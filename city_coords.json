@@ -1,0 +1,92 @@
+{
+  "Johannesburg": [
+    -26.205,
+    28.0497,
+    "Johannesburg, City of Johannesburg Metropolitan Mu"
+  ],
+  "Soweto": [
+    -26.2228,
+    27.89,
+    "Soweto, City of Johannesburg Metropolitan Municipa"
+  ],
+  "Pretoria": [
+    -25.7459,
+    28.1879,
+    "Pretoria, City of Tshwane Metropolitan Municipalit"
+  ],
+  "Centurion": [
+    -25.8364,
+    28.1803,
+    "Centurion, City of Tshwane Metropolitan Municipali"
+  ],
+  "Sandton": [
+    -26.0682,
+    28.048,
+    "Sandton, Johannesburg Ward 103, Sandton, City of J"
+  ],
+  "Germiston": [
+    -26.2294,
+    28.1806,
+    "Germiston, City of Ekurhuleni Metropolitan Municip"
+  ],
+  "Krugersdorp": [
+    -26.0956,
+    27.7756,
+    "Krugersdorp, Mogale City Local Municipality, West "
+  ],
+  "Randburg": [
+    -26.0916,
+    28.002,
+    "Randburg, City of Johannesburg Metropolitan Munici"
+  ],
+  "Benoni": [
+    -26.193,
+    28.3082,
+    "Benoni, City of Ekurhuleni Metropolitan Municipali"
+  ],
+  "Springs": [
+    -26.255,
+    28.4373,
+    "Springs, City of Ekurhuleni Metropolitan Municipal"
+  ],
+  "Vereeniging": [
+    -26.6747,
+    27.9261,
+    "Vereeniging, Emfuleni Local Municipality, Sedibeng"
+  ],
+  "Klerksdorp": [
+    -26.8625,
+    26.6657,
+    "Klerksdorp, Matlosana Local Municipality, Dr Kenne"
+  ],
+  "Johannesburg": [
+    -26.2041,
+    28.0473,
+    "Johannesburg, City of Johannesburg Metropolitan Municipality, Gauteng"
+  ],
+  "Nelspruit": [
+    -25.4729,
+    30.9773,
+    "Mbombela, Ehlanzeni, Mpumalanga, 1201, South Afric"
+  ],
+  "Bloemfontein": [
+    -29.1164,
+    26.2155,
+    "Bloemfontein, Mangaung Metropolitan Municipality, "
+  ],
+  "Durban": [
+    -29.8618,
+    31.0099,
+    "Durban, eThekwini Metropolitan Municipality, KwaZu"
+  ],
+  "Cape Town": [
+    -33.9288,
+    18.4172,
+    "Cape Town, City of Cape Town, Western Cape, 8001, "
+  ],
+  "Port Elizabeth": [
+    -33.9608,
+    25.6022,
+    "Port Elizabeth, Nelson Mandela Bay, Eastern Cape"
+  ]
+}
